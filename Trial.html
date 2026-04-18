@@ -1,0 +1,102 @@
+<head>
+  <style>.destination-card {
+  width: 320px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.destination-card:hover {
+  transform: translateY(-8px);
+}
+
+/* Image */
+.destination-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Content */
+.card-content {
+  padding: 20px;
+}
+
+/* Tags */
+.tags {
+  margin-bottom: 10px;
+}
+
+.tags span {
+  background-color: #b11226; /* your brand red */
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-right: 8px;
+}
+
+/* Title */
+.card-content h3 {
+  margin: 10px 0;
+  font-size: 22px;
+}
+
+/* Description */
+.card-content p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* Bottom */
+.card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Button */
+.explore-btn {
+  background-color: #0d47a1;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.explore-btn:hover {
+  background-color: #093170;
+}</style>
+</head>
+<div class="destination-card">
+  <img src="Images/goa.jpg" alt="Goa">
+
+  <div class="card-content">
+
+    <!-- Tags -->
+    <div class="tags">
+      <span>Beaches</span>
+      <span>Nightlife</span>
+      <span>Heritage</span>
+    </div>
+
+    <!-- Title -->
+    <h3>Goa</h3>
+
+    <!-- Description -->
+    <p>
+      Experience the charm of sun-kissed beaches, vibrant nightlife, and rich heritage.
+    </p>
+
+    <!-- Bottom Section -->
+    <div class="card-bottom">
+      <span class="location">📍 India</span>
+      <a href="#" class="explore-btn">Explore →</a>
+    </div>
+
+  </div>
+</div>
