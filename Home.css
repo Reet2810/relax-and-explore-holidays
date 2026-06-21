@@ -37,40 +37,51 @@ header {
 
 /* HERO SECTION */
 .hero {
-  height: 100vh;
-  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
-              url("Images/pexels-pixabay-221471.jpg") no-repeat center center/cover;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  color: white;
-}
+    position: relative;
+    height: 110vh;
 
-.hero-content h1 {
-  font-size: 60px;
-  margin-bottom: 20px;
-}
+    background:
+        url("Images/WhatsApp Image 2026-06-21 at 1.42.02 PM.jpeg")
+        no-repeat center center/cover;
 
-.hero-content p {
-  font-size: 20px;
-  margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .btn {
-  padding: 12px 30px;
-  font-size: 18px;
-  background-color: #b11226;
-  border: none;
-  border-radius: 30px;
-  cursor: pointer;
-  color: white;
-  transition: 0.3s ease;
+    position: absolute;
 
+    padding: 14px 28px;
+    background-color: #b11226;
+    color: white;
+
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+
+    border-radius: 30px;
+    transition: 0.3s ease;
 }
 
 .btn:hover {
-  background-color: #8f0d1f;
+    background-color: #8f0d1f;
+    transform: translateY(-3px);
+}
+.hero-buttons {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.btn-left {
+    top: 50%;
+    left: 18%;
+}
+
+.btn-right {
+    top: 50%;
+    right: 18%;
 }
 
 /* POPULAR DESTINATIONS */
