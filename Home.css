@@ -12,23 +12,27 @@ header {
     background-color: white;
     padding: 10px 60px;
 }
+
 .navbar {
     display: grid;
     grid-template-columns: auto 1fr auto;
     align-items: center;
 }
-.logo{
+
+.logo {
     display: block;
     color: white;
     font-size: 20px;
 }
-.navlinks{
+
+.navlinks {
     display: flex;
     gap: 40px;
     list-style: none;
     justify-content: center;
 }
-.navlinks a{
+
+.navlinks a {
     text-decoration: none;
     color: black;
     font-weight: 500;
@@ -38,61 +42,70 @@ header {
 /* HERO SECTION */
 .hero {
     position: relative;
-    height: 110vh;
+    height: 90vh;
 
     background:
-        url("Images/WhatsApp Image 2026-06-21 at 1.42.02 PM.jpeg")
-        no-repeat center center/cover;
+        url("Images/pexels-pixabay-221471.jpg") no-repeat center center/cover;
 
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
-.btn {
-    position: absolute;
-
-    padding: 14px 28px;
-    background-color: #b11226;
+.hero-content {
+    position: relative;
+    z-index: 2;
     color: white;
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.15);
+}
+.hero-content h1 {
+    font-size: 60px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+}
 
+.hero-content p {
+    font-size: 24px;
+    margin-bottom: 30px;
+    font-weight: 300;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 35px;
+    background: #b11226;
+    color: #fff;
     text-decoration: none;
-    font-size: 18px;
-    font-weight: 600;
-
     border-radius: 30px;
-    transition: 0.3s ease;
+    font-size: 18px;
+    transition: 0.3s;
 }
 
 .btn:hover {
-    background-color: #8f0d1f;
-    transform: translateY(-3px);
-}
-.hero-buttons {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-}
-
-.btn-left {
-    top: 50%;
-    left: 18%;
-}
-
-.btn-right {
-    top: 50%;
-    right: 18%;
+    background: #8f0d1f;
 }
 
 /* POPULAR DESTINATIONS */
 .destinations {
-    padding: 80px 80px;  /* increase side spacing */
+    padding: 80px 80px;
+    /* increase side spacing */
     background-color: #f9f9f9;
 }
+
 .container {
     max-width: 1200px;
-    margin: 0 auto;   /* centers everything */
-    padding: 0 20px;  /* small side spacing */
+    margin: 0 auto;
+    /* centers everything */
+    padding: 0 20px;
+    /* small side spacing */
 }
 
 /* Section Heading */
@@ -101,43 +114,50 @@ header {
     margin-bottom: 50px;
     text-align: center;
 }
+
 .destination-container {
     display: grid;
-    grid-template-columns: repeat(4, 1fr); /* 4 cards per row */
+    grid-template-columns: repeat(4, 1fr);
+    /* 4 cards per row */
     gap: 30px;
 }
 
-.destination-card{
-    width: 100%;   /* auto fit grid */
+.destination-card {
+    width: 100%;
+    /* auto fit grid */
     border-radius: 10px;
     background: white;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
     overflow: hidden;
 }
-.destination-card img{
+
+.destination-card img {
     width: 100%;
     height: 200px;
     object-fit: cover;
 }
 
-.card-content{
+.card-content {
     padding: 20px;
 }
-.card-content h3{
+
+.card-content h3 {
     margin: 10px 0;
     font-size: 22px;
 }
+
 .card-content p {
-  font-size: 14px;
-  margin-bottom: 20px;
+    font-size: 14px;
+    margin-bottom: 20px;
 }
 
-.card-bottom{
+.card-bottom {
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
-.explore-btn{
+
+.explore-btn {
     background-color: #0d47a1;
     color: white;
     padding: 8px 16px;
@@ -145,90 +165,94 @@ header {
     text-decoration: none;
     font-size: 14px;
 }
+
 .explore-btn:hover {
     background-color: #154fa3;
 }
+
 .explore-more {
-  text-align: center;
-  margin-top: 30px;   /* space above button */
-  margin-bottom: 20px;
+    text-align: center;
+    margin-top: 30px;
+    /* space above button */
+    margin-bottom: 20px;
 }
 
 .explore-more-btn {
-  display: inline-block;
-  padding: 16px 45px;
-  background-color: #b11226; /* your brand red */
-  color: white;
-  text-decoration: none;
-  font-size: 17px;
-  border-radius: 5px;
-  transition: 0.3s;
+    display: inline-block;
+    padding: 16px 45px;
+    background-color: #b11226;
+    /* your brand red */
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    border-radius: 5px;
+    transition: 0.3s;
 }
 
 .explore-more-btn:hover {
-  background-color: #8f0d1f;
+    background-color: #8f0d1f;
 }
 
-@media (max-width: 1024px) {  
-  .destination-container {  
-    grid-template-columns: repeat(2, 1fr);  
-  }  
-}  
+@media (max-width: 1024px) {
+    .destination-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
 
-@media (max-width: 600px) {  
-  .destination-container {  
-    grid-template-columns: 1fr;  
-  }  
+@media (max-width: 600px) {
+    .destination-container {
+        grid-template-columns: 1fr;
+    }
 }
 
 /* ABOUT */
 .about {
-  padding: 100px 0;
-  background-color: #ffffff;
+    padding: 100px 0;
+    background-color: #ffffff;
 }
 
 .about-container {
-  display: flex;
-  align-items: center;
-  gap: 50px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
 }
 
 /* Image */
 .about-image img {
-  width: 100%;
-  max-width: 500px;
-  border-radius: 12px;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 12px;
 }
 
 /* Content */
 .about-content {
-  max-width: 500px;
+    max-width: 500px;
 }
 
 .about-content h2 {
-  font-size: 36px;
-  margin-bottom: 20px;
+    font-size: 36px;
+    margin-bottom: 20px;
 }
 
 .about-content p {
-  font-size: 15px;
-  margin-bottom: 15px;
-  color: #555;
+    font-size: 15px;
+    margin-bottom: 15px;
+    color: #555;
 }
 
 /* Button */
 .about-btn {
-  display: inline-block;
-  margin-top: 10px;
-  padding: 12px 28px;
-  background-color: #b11226;
-  color: white;
-  text-decoration: none;
-  border-radius: 5px;
+    display: inline-block;
+    margin-top: 10px;
+    padding: 12px 28px;
+    background-color: #b11226;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
 }
 
 .about-btn:hover {
-  background-color: #8f0d1f;
+    background-color: #8f0d1f;
 }
 
 /* CONTACT US */
@@ -288,39 +312,40 @@ header {
 .contact-form button:hover {
     background: #8f0d1f;
 }
-.contact-info{
+
+.contact-info {
     display: flex;
     justify-content: center;
     gap: 30px;
     flex-wrap: wrap;
     margin-top: 60px;
 }
-.info-card{
+
+.info-card {
     width: 300px;
     background: white;
     padding: 30px;
     border-radius: 10px;
     text-align: center;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
 }
 
-.info-card i{
+.info-card i {
     font-size: 28px;
     color: #b11226;
     margin-bottom: 15px;
 }
 
-.info-card h3{
+.info-card h3 {
     margin-bottom: 15px;
 }
+
 /* GUEST BOOK */
-.guestbook-hero{
+.guestbook-hero {
     background:
-    linear-gradient(
-        rgba(0,0,0,0.55),
-        rgba(0,0,0,0.55)
-    ),
-    url("Images/pexels-pixabay-221471.jpg") no-repeat center center;
+        linear-gradient(rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.55)),
+        url("Images/pexels-pixabay-221471.jpg") no-repeat center center;
 
     background-size: cover;
     background-position: center;
@@ -332,68 +357,70 @@ header {
     padding: 140px 20px;
 }
 
-.guestbook-hero h1{
+.guestbook-hero h1 {
     font-size: 56px;
     margin-bottom: 15px;
 }
 
-.guestbook-hero p{
+.guestbook-hero p {
     font-size: 18px;
     max-width: 700px;
     margin: auto;
 }
-.testimonials{
+
+.testimonials {
     padding: 100px 20px;
     background-color: #f9f9f9;
 }
 
-.testimonials h2{
+.testimonials h2 {
     text-align: center;
     font-size: 42px;
     margin-bottom: 60px;
 }
 
-.testimonial-grid{
+.testimonial-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 30px;
 }
 
-.testimonial-card{
+.testimonial-card {
     background: white;
     padding: 30px;
     border-radius: 12px;
 
-    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
 
     transition: 0.3s;
 }
 
-.testimonial-card:hover{
+.testimonial-card:hover {
     transform: translateY(-5px);
 }
 
-.stars{
+.stars {
     color: #f4b400;
     font-size: 22px;
     margin-bottom: 15px;
 }
 
-.testimonial-card p{
+.testimonial-card p {
     color: #555;
     line-height: 1.8;
     margin-bottom: 20px;
 }
 
-.testimonial-card h3{
+.testimonial-card h3 {
     margin-bottom: 5px;
 }
 
-.testimonial-card span{
+.testimonial-card span {
     color: #777;
     font-size: 14px;
 }
-.review-source{
+
+.review-source {
     display: inline-block;
     margin-top: 8px;
 
@@ -406,12 +433,13 @@ header {
     padding: 5px 10px;
     border-radius: 20px;
 }
-.google-review-btn{
+
+.google-review-btn {
     text-align: center;
     margin-top: 50px;
 }
 
-.google-review-btn a{
+.google-review-btn a {
     display: inline-block;
     padding: 14px 30px;
     background-color: #4285F4;
@@ -422,7 +450,7 @@ header {
     transition: 0.3s;
 }
 
-.google-review-btn a:hover{
+.google-review-btn a:hover {
     background-color: #3367d6;
 }
 
@@ -504,71 +532,81 @@ header {
 
 /* DOMESTIC PACKAGES */
 
-.dom_pack{
+.dom_pack {
     display: flex;
     gap: 20px;
 }
-.dom_pic{
+
+.dom_pic {
     display: block;
     color: white;
 }
-#dom1{
+
+#dom1 {
     background-image: url(Andaman1.jpg);
     background-size: contain;
     background-repeat: no-repeat;
     height: 150px;
     width: 150px;
 }
-#dom2{
+
+#dom2 {
     background-image: url(Ayodhya1.jpg);
     background-size: contain;
     background-repeat: no-repeat;
     height: 100px;
     width: 150px;
 }
-#dom3{
+
+#dom3 {
     background-image: url(Goa1.jpg);
     background-size: contain;
     background-repeat: no-repeat;
     height: 100px;
     width: 150px;
 }
-#dom4{
+
+#dom4 {
     background-image: url(Gujarat1.jpg);
     background-size: contain;
     background-repeat: no-repeat;
     height: 150px;
     width: 150px;
 }
-#dom5{
+
+#dom5 {
     background-image: url(Himachal.jpg);
     background-size: contain;
     background-repeat: no-repeat;
     height: 150px;
     width: 150px;
 }
-#dom6{
+
+#dom6 {
     background-image: url(Kerala1.jpg);
     background-size: contain;
     background-repeat: no-repeat;
     height: 150px;
     width: 150px;
 }
-#dom7{
+
+#dom7 {
     background-image: url(Ladakh.webp);
     background-size: contain;
     background-repeat: no-repeat;
     height: 100px;
     width: 150px;
 }
-#dom8{
+
+#dom8 {
     background-image: url(Rajasthan1.jpg);
     background-size: contain;
     background-repeat: no-repeat;
     height: 100px;
     width: 150px;
 }
-#dom9{
+
+#dom9 {
     background-image: url(Sikkim1.avif);
     background-size: contain;
     background-repeat: no-repeat;
